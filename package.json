@@ -1,0 +1,17 @@
+{
+  "name": "siri-shortcut-hk-bus-eta-bot",
+  "version": "1.0.0",
+  "description": "Bot for kennyfong19931/siri-shortcut-hk-bus-eta",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "deploy": "tgcloud push"
+  },
+  "keywords": [],
+  "author": "kennyfong",
+  "license": "MIT",
+  "devDependencies": {
+    "@tgcloud/cli": "^0.3.0"
+  },
+  "type": "module"
+}
